@@ -1,5 +1,7 @@
 # LenovoBiosGui
 
+> **Guide & Preview:** [amarnl.github.io/guides/lenovobiosgui.html](https://amarnl.github.io/guides/lenovobiosgui.html) · **Hub:** [amarnl.github.io](https://amarnl.github.io/)
+
 Windows GUI tool (C# WinForms + PowerShell) to inspect, filter, and safely edit Lenovo BIOS/UEFI settings from Windows via `root\wmi` (`Lenovo_BiosSetting` and `Lenovo_GetBiosSelections`).
 
 ## Features
